@@ -1,0 +1,40 @@
+{
+  "name": "Kimi Code Mobile",
+  "url": "https://github.com/huan0111/kimi-code-mobile",
+  "descriptionZh": "非官方安卓客户端，按项目显示电脑上 Kimi Code Desktop 的会话，方便查看任务进度、处理权限审批和继续对话。",
+  "descriptionEn": "An unofficial Android client for Kimi Code Desktop that groups sessions by project so users can check progress, approve requests and continue conversations.",
+  "category": "apps",
+  "agents": [
+    "kimi"
+  ],
+  "protocolVersion": 1,
+  "id": "entry-kimi-code-mobile",
+  "publication": "pending",
+  "officialSubject": "community",
+  "official": false,
+  "kind": "app",
+  "scope": "eco",
+  "author": {
+    "name": "huan0111",
+    "url": "https://github.com/huan0111"
+  },
+  "repoUrl": "https://github.com/huan0111/kimi-code-mobile",
+  "homepage": "https://huan0111.github.io/kimi-code-mobile/",
+  "kimiEvidence": [
+    {
+      "url": "https://github.com/huan0111/kimi-code-mobile/blob/3c05e11a95e803bbaed1f289fbf89041bba012eb/README.md",
+      "note": "The project documents pairing with Kimi Code Desktop, switching sessions by project, monitoring running tasks and responding to permission requests."
+    },
+    {
+      "url": "https://github.com/huan0111/kimi-code-mobile/releases/tag/1.1",
+      "note": "Release 1.1 provides the Android APK."
+    }
+  ],
+  "review": {
+    "checkedAt": "2026-12-19",
+    "revision": "3c05e11a95e803bbaed1f289fbf89041bba012eb",
+    "note": "Submitter checked the public README, attribution and 1.1 release asset. No new device test was performed for this submission. Awaiting community review."
+  },
+  "bodyZh": "## 简介\nKimi Code Mobile 是 huan0111 基于 KimiRC 开发的非官方安卓客户端。全屏项目列表标出正在运行的会话。用户可以进入电脑上的原会话查看进度、处理权限请求或补充指令。\n\n## 快速使用\n1. 在电脑上打开 Kimi Code Desktop，在设置中开启远程控制。\n2. 安装项目发布的安卓 APK，在「远程设备」点「＋」，扫描电脑上的配对二维码。\n3. 用同一 Kimi 账号登录，选择设备、项目和会话。\n\n## 前提与限制\n需要 Android 9 及以上版本以及有远程控制权限的账号。任务在电脑上运行，电脑须保持唤醒和联网。请勿分享配对二维码或链接。\n\n## 来源\n[项目说明](https://github.com/huan0111/kimi-code-mobile/blob/3c05e11a95e803bbaed1f289fbf89041bba012eb/README.md) · [1.1 版本](https://github.com/huan0111/kimi-code-mobile/releases/tag/1.1)",
+  "bodyEn": "## Overview\nKimi Code Mobile is an unofficial Android client maintained by huan0111 and derived from KimiRC. Its full-screen project list marks running sessions. Open an existing desktop session to check progress, handle permission requests or send follow-up instructions.\n\n## Quick start\n1. Enable Remote Control in Kimi Code Desktop settings.\n2. Install the Android APK from the project releases. Tap + in the device list and scan the pairing QR code on the computer.\n3. Sign in with the same Kimi account and select the computer, project and session.\n\n## Requirements and limits\nRequires Android 9 or later and an account with Remote Control access. Tasks run on the computer, which must stay awake and online. Keep pairing codes and links private.\n\n## Sources\n[Project README](https://github.com/huan0111/kimi-code-mobile/blob/3c05e11a95e803bbaed1f289fbf89041bba012eb/README.md) · [Release 1.1](https://github.com/huan0111/kimi-code-mobile/releases/tag/1.1)"
+}
