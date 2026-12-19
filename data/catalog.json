@@ -1,7 +1,7 @@
 {
   "protocolVersion": 1,
   "repository": "kimi-builders/awesome-kimi-builders",
-  "entryCount": 52,
+  "entryCount": 53,
   "pendingIds": [
     "entry-agentkimi",
     "entry-ai-sdk-moonshotai",
@@ -23,6 +23,7 @@
     "entry-kimi-api-mcp",
     "entry-kimi-audio",
     "entry-kimi-builders-usage",
+    "entry-kimi-code-mobile",
     "entry-kimi-code-zed-extension",
     "entry-kimi-cookbook",
     "entry-kimi-k2",
@@ -192,5 +193,5 @@
       "sourceFile": "data/entries/yann-up-kimi-code-desktop.json"
     }
   ],
-  "digest": "c3c0e2c8bc61980d52a201e961c7f49332a613aac46c5d202f3ab5d5cf7c11eb"
+  "digest": "5b5fa32380a3daecb859fb1b12538a56d17a60a28a0e60f1c512c3955652a14d"
 }
