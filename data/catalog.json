@@ -1,11 +1,12 @@
 {
   "protocolVersion": 1,
   "repository": "kimi-builders/awesome-kimi-builders",
-  "entryCount": 52,
+  "entryCount": 53,
   "pendingIds": [
     "entry-agentkimi",
     "entry-ai-sdk-moonshotai",
     "entry-aliyun-bailian-kimi",
+    "entry-awesome-kimi-k3-2-flash",
     "entry-chatgpt-on-wechat",
     "entry-checkpoint-engine",
     "entry-chrome-translator",
@@ -192,5 +193,5 @@
       "sourceFile": "data/entries/yann-up-kimi-code-desktop.json"
     }
   ],
-  "digest": "c3c0e2c8bc61980d52a201e961c7f49332a613aac46c5d202f3ab5d5cf7c11eb"
+  "digest": "c08f3baa5e335cea644025f077bb93f68db66a5865f633acbcbb8de38607b767"
 }
